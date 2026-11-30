@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="EducSex Villa Victoria: orientación, información y redes de apoyo juvenil.">
+  <title>EducSex | Villa Victoria</title>
+  <link rel="icon" href="assets/cecytem-logo.jpg">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar navbar-expand-lg container py-3">
+      <a class="navbar-brand d-flex align-items-center gap-2" href="#inicio">
+        <img src="assets/cecytem-logo.jpg" class="brand-logo" alt="Logotipo CECyTEM">
+        <span><strong>EducSex</strong><small class="d-block">Villa Victoria</small></span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-label="Abrir menú">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
+          <li class="nav-item"><a class="nav-link" href="#informacion">Información</a></li>
+          <li class="nav-item"><a class="nav-link" href="#mitos">Mitos y realidades</a></li>
+          <li class="nav-item"><a class="nav-link" href="#centros">Centros de salud</a></li>
+          <li class="nav-item"><a class="nav-link" href="#orientacion">Orientación</a></li>
+          <li class="nav-item"><a class="nav-link" href="#evaluacion">Evaluación</a></li>
+          <li class="nav-item"><button class="btn btn-outline-green btn-sm ms-lg-2" id="openLogin">Iniciar sesión</button></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section id="inicio" class="hero-section">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow">Plataforma de concientización y apoyo juvenil</span>
+          <h1>Tu información también es una forma de cuidarte.</h1>
+          <p class="hero-copy">Un espacio educativo, respetuoso y confidencial para conocer tus derechos, resolver dudas y encontrar opciones de orientación sobre salud sexual y reproductiva.</p>
+          <div class="d-flex flex-wrap gap-2">
+            <a href="#informacion" class="btn btn-green">Explorar información</a>
+            <a href="#orientacion" class="btn btn-light-green">Solicitar orientación</a>
+          </div>
+          <p class="small-note mt-3">La plataforma ofrece información educativa. No sustituye la consulta con personal de salud.</p>
+        </div>
+        <div class="hero-card">
+          <img src="assets/cecytem-logo.jpg" alt="Logotipo del CECyTEM" class="hero-logo">
+          <div class="hero-card-line"></div>
+          <h2>EducSex</h2>
+          <p>Aprender · prevenir · acompañar</p>
+          <span class="mini-label">CECyTEM · Villa Victoria</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="container section-pad" id="informacion">
+      <div class="section-heading">
+        <span class="eyebrow">Conocimiento y derechos</span>
+        <h2>Información para tomar decisiones informadas</h2>
+        <p>Conoce los temas principales del proyecto y consulta fuentes institucionales.</p>
+      </div>
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-4"><article class="info-card h-100"><span class="card-number">01</span><h3>Derechos sexuales y reproductivos</h3><p>Toda persona tiene derecho a recibir información clara, acceder a servicios de salud, expresar decisiones libres y recibir un trato digno, sin discriminación ni violencia.</p><a href="https://www.gob.mx/salud" target="_blank" rel="noopener">Consultar Secretaría de Salud</a></article></div>
+        <div class="col-md-6 col-lg-4"><article class="info-card h-100"><span class="card-number">02</span><h3>Proyecto de vida y bienestar</h3><p>Un embarazo temprano puede influir en los estudios, planes personales, economía y bienestar socioemocional. La orientación oportuna ayuda a conocer opciones y redes de apoyo.</p><a href="https://www.imssbienestar.gob.mx/" target="_blank" rel="noopener">Consultar IMSS-Bienestar</a></article></div>
+        <div class="col-md-6 col-lg-4"><article class="info-card h-100"><span class="card-number">03</span><h3>Datos y contexto local</h3><p>El proyecto contempla información oficial sobre embarazo adolescente en Villa Victoria y el Estado de México. Los datos deben incorporarse después de verificarlos en fuentes oficiales.</p><a href="https://www.inegi.org.mx/" target="_blank" rel="noopener">Consultar INEGI</a></article></div>
+      </div>
+      <div class="source-note mt-4">
+        <strong>Nota sobre estadísticas:</strong> No se presentan cifras locales inventadas. Para completar este apartado, el administrador debe agregar el año, indicador, población, fuente y enlace de cada dato oficial de INEGI o Secretaría de Salud del Estado de México.
+      </div>
+    </section>
+
+    <section class="soft-section" id="mitos">
+      <div class="container section-pad">
+        <div class="section-heading">
+          <span class="eyebrow">Aprende a identificar información confiable</span>
+          <h2>Mitos y realidades</h2>
+          <p>Selecciona una tarjeta para conocer la explicación.</p>
+        </div>
+        <div class="row g-3" id="mythGrid"></div>
+      </div>
+    </section>
+
+    <section class="container section-pad" id="centros">
+      <div class="section-heading">
+        <span class="eyebrow">Atención y acompañamiento</span>
+        <h2>Ubica servicios de salud</h2>
+        <p>Permite el acceso a tu ubicación para centrar el mapa. También puedes buscar servicios de salud cercanos en OpenStreetMap.</p>
+      </div>
+      <div class="map-panel">
+        <div class="map-copy">
+          <h3>Centros de atención médica</h3>
+          <p id="locationStatus">Aún no se ha compartido tu ubicación.</p>
+          <button class="btn btn-green" id="locateBtn">Usar mi ubicación</button>
+          <a class="btn btn-outline-green mt-2" href="https://www.openstreetmap.org/search?query=centro%20de%20salud%20Villa%20Victoria%20Estado%20de%20Mexico" target="_blank" rel="noopener">Buscar centros en Villa Victoria</a>
+          <p class="tiny-note mt-3">Confirma directamente con cada institución sus horarios, servicios y disponibilidad. No compartas tu ubicación si no lo deseas.</p>
+        </div>
+        <div class="map-frame-wrap"><iframe id="mapFrame" title="Mapa de referencia de Villa Victoria" loading="lazy" src="https://www.openstreetmap.org/export/embed.html?bbox=-100.02%2C19.40%2C-99.90%2C19.52&layer=mapnik"></iframe></div>
+      </div>
+    </section>
+
+    <section class="soft-section" id="orientacion">
+      <div class="container section-pad">
+        <div class="section-heading">
+          <span class="eyebrow">Espacio de escucha</span>
+          <h2>Chat de orientación anónimo</h2>
+          <p>No necesitas escribir tu nombre. Evita compartir datos personales, dirección, teléfono o información que te identifique.</p>
+        </div>
+        <div class="chat-shell">
+          <div class="chat-top"><div><strong>Orientación EducSex</strong><small>Respuestas educativas automatizadas</small></div><span class="status-dot">Disponible</span></div>
+          <div id="chatMessages" class="chat-messages" aria-live="polite">
+            <div class="message bot-message">Hola. Puedo compartir información general sobre derechos, prevención, embarazo adolescente y cómo buscar atención profesional. ¿Sobre qué tema tienes dudas?</div>
+          </div>
+          <form id="chatForm" class="chat-form">
+            <input id="chatInput" class="form-control" maxlength="500" placeholder="Escribe tu pregunta sin datos personales..." autocomplete="off" required>
+            <button class="btn btn-green" type="submit">Enviar</button>
+          </form>
+          <p class="tiny-note px-3 pb-3 mb-0">Este chat es una demostración automatizada y no es atendido en tiempo real. Si necesitas atención médica, acude a un centro de salud o habla con una persona adulta de confianza.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="container section-pad" id="evaluacion">
+      <div class="section-heading">
+        <span class="eyebrow">Comprueba lo aprendido</span>
+        <h2>Evaluación de conocimientos</h2>
+        <p>Responde el cuestionario. Al finalizar recibirás una retroalimentación automática.</p>
+      </div>
+      <div class="quiz-card">
+        <form id="quizForm">
+          <div id="quizQuestions"></div>
+          <button class="btn btn-green mt-3" type="submit">Calificar respuestas</button>
+        </form>
+        <div id="quizResult" class="quiz-result mt-3" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section class="soft-section">
+      <div class="container section-pad">
+        <div class="section-heading">
+          <span class="eyebrow">Acceso al sistema</span>
+          <h2>Panel de usuario y administración</h2>
+          <p>Inicia sesión para acceder al panel correspondiente a tu rol.</p>
+        </div>
+        <div class="row g-4">
+          <div class="col-md-6"><div class="role-card"><h3>Panel de usuario</h3><p>Consulta información, realiza evaluaciones y revisa tus resultados.</p><button class="btn btn-outline-green" id="userPanelBtn">Abrir panel de usuario</button></div></div>
+          <div class="col-md-6"><div class="role-card"><h3>Panel de administrador</h3><p>Consulta el estado de la plataforma y gestiona información institucional.</p><button class="btn btn-outline-green" id="adminPanelBtn">Abrir panel de administrador</button></div></div>
+        </div>
+        <div id="dashboard" class="dashboard mt-4 d-none"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="d-flex align-items-center gap-3"><img src="assets/cecytem-logo.jpg" alt="Logotipo CECyTEM"><div><strong>EducSex Villa Victoria</strong><small class="d-block">Proyecto Escolar Comunitario · CECyTEM</small></div></div>
+      <p>Material educativo. La información debe verificarse con instituciones de salud.</p>
+    </div>
+  </footer>
+
+  <div class="modal fade" id="loginModal" tabindex="-1" aria-labelledby="loginTitle" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered"><div class="modal-content login-modal">
+      <div class="modal-header"><h2 class="modal-title fs-5" id="loginTitle">Acceso a EducSex</h2><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button></div>
+      <div class="modal-body">
+        <form id="loginForm">
+          <label class="form-label" for="email">Correo electrónico</label><input id="email" type="email" class="form-control mb-3" placeholder="correo@ejemplo.com" required>
+          <label class="form-label" for="password">Contraseña</label><input id="password" type="password" class="form-control mb-3" minlength="4" required>
+          <button class="btn btn-green w-100" type="submit">Iniciar sesión</button>
+        </form>
+        <div id="loginMessage" class="small mt-3" role="status"></div>
+        <div class="demo-access mt-3"><strong>Acceso de demostración local</strong><br>Usuario: usuario@educsex.mx<br>Administrador: admin@educsex.mx<br>Contraseña de ambos: EducSex2026</div>
+        <p class="tiny-note mt-2 mb-0">Las cuentas de demostración solo sirven para probar la interfaz. Configura Supabase antes de publicar el sitio.</p>
+      </div>
+    </div></div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="supabase-config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
