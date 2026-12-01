@@ -74,3 +74,5 @@ Estas cuentas de demostración solo funcionan cuando Supabase **no** está confi
 6. Espera a que GitHub Pages genere el enlace.
 7. Revisa el sitio publicado. La geolocalización normalmente requiere HTTPS; GitHub Pages ofrece HTTPS.
 
+8. Actualización del proyecto EducSex.
+
